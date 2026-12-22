@@ -35,8 +35,6 @@ WINDOWS
     Traduction-Francaise.bat status
     Traduction-Francaise.bat install --path "D:\SteamLibrary\steamapps\common\Here Comes Niko\Here Comes Niko!_Data\StreamingAssets\aa"
 
-Guide complet (a copier dans un guide Steam) : GUIDE-STEAM.md
-
 REGLES
   - Fermer le jeu avant d'installer ou de desinstaller.
   - L'installation remplace 11 fichiers du jeu (catalog.json + 10 *.bundle). Les originaux sont
