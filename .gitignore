@@ -1,0 +1,8 @@
+# Archives à joindre aux Releases GitHub
+dist/*.zip
+
+# Copies de travail locales
+backup/
+
+# Fichiers > 100 Mo (limite GitHub) : fournis dans le zip de la Release
+mod/
